@@ -37,7 +37,7 @@ SYMBOLS = {
     "1232.TW": {"upper": 180, "lower": 143},
     "4772.TWO": {"upper": 288, "lower": 187},
     "2912.TW": {"upper": 250, "lower": 200},
-    "00662.TW": {"upper": 135, "lower": 106},
+    "00662.TW": {"upper": 35, "lower": 20},
 }
 
 # ===== TAIWAN MONTHLY REVENUE CONFIG =====
