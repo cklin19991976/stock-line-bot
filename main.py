@@ -20,7 +20,7 @@ SYMBOLS = {
     "ASML": {"upper": 2000, "lower": 1250},
  #   "SOXX": {"upper": 620, "lower": 436},
     "GOOG": {"upper": 380, "lower": 242},
-    "MSFT": {"upper": 614, "lower": 475},
+    "MSFT": {"upper": 614, "lower": 445},
     "TLT": {"upper": 87, "lower": 76.43},
     "ISRG": {"upper": 500, "lower": 360},
     "NVDA": {"upper": 194, "lower": 100},
